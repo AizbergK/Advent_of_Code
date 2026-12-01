@@ -1,0 +1,8 @@
+[package]
+name = "Advent_of_Code"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "01_dusty_shed"
+path = "2026/rust/01_dusty_shed.rs"

@@ -1,0 +1,84 @@
+# Automatically generated puzzle data
+/utils/input.txt
+/utils/test.txt
+/utils/output.txt
+
+# IDE caches and local settings
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Build directories
+/build/
+/out/
+/target/
+/2026/rust/target/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+x64/
+x86/
+
+# Visual Studio project files
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.VC.db
+*.VC.opendb
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+compile_commands.json
+install_manifest.txt
+CTestTestfile.cmake
+
+# Ninja generated files
+build.ninja
+rules.ninja
+.ninja_deps
+.ninja_log
+
+# Compiled binaries and libraries
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+*.out
+
+# Debug symbols and intermediate files
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.pch
+*.tlog
+*.res
+
+# C++ compiled modules
+*.ifc
+*.bmi
+*.pcm
+*.gcm
+gcm.cache/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.log
