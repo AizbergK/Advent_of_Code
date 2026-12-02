@@ -22,7 +22,7 @@ void run_program(std::string const& input, std::string_view comment)
 {
     data_type data{};
 
-    TimerUtility timer, part1_timer, part2_timer;
+    TimerUtility timer;
 
     // Read and parse input
     timer.startTimer();
