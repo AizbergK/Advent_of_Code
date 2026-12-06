@@ -132,6 +132,4 @@ std::uint64_t part_two(data_type& data)
     }
 
     return result;
-
-    return result;
 }
